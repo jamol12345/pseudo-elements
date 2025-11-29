@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gaming Portal</title>
+  <link rel="stylesheet" href="styles.css">
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;700;900&family=Rajdhani:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+  <!-- Animated Background -->
+  <div class="bg-animation">
+    <div class="particle"></div>
+    <div class="particle"></div>
+    <div class="particle"></div>
+    <div class="particle"></div>
+    <div class="particle"></div>
+    <div class="particle"></div>
+    <div class="particle"></div>
+    <div class="particle"></div>
+  </div>
+
+  <!-- Navbar -->
+  <nav id="navbar">
+    <div class="logo">
+      <i class="fas fa-gamepad"></i>
+      <span>GAMEZONE</span>
+    </div>
+    <ul class="nav-links">
+      <li><a href="#home" class="active">HOME</a></li>
+      <li><a href="#games">GAMES</a></li>
+      <li><a href="#leaderboard">LEADERBOARD</a></li>
+      <li><a href="#contact">CONTACT</a></li>
+    </ul>
+    <div class="hamburger">
+      <i class="fas fa-bars"></i>
+    </div>
+  </nav>
+
+  <!-- Main Content -->
+  <main>
+    <section id="home" class="hero">
+      <div class="hero-content">
+        <h1 class="glitch" data-text="WELCOME TO GAMEZONE">WELCOME TO GAMEZONE</h1>
+        <p class="hero-subtitle">ENTER THE ARENA • DOMINATE THE GAME</p>
+        <div class="hero-buttons">
+          <button class="btn-primary">PLAY NOW</button>
+          <button class="btn-secondary">WATCH TRAILER</button>
+        </div>
+        <div class="stats">
+          <div class="stat">
+            <span class="stat-number">2.5M</span>
+            <span class="stat-label">PLAYERS</span>
+          </div>
+          <div class="stat">
+            <span class="stat-number">500+</span>
+            <span class="stat-label">GAMES</span>
+          </div>
+          <div class="stat">
+            <span class="stat-number">24/7</span>
+            <span class="stat-label">ONLINE</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="games" class="section">
+      <h2 class="section-title">FEATURED GAMES</h2>
+      <div class="games-grid">
+        <div class="game-card">
+          <div class="game-image">
+            <img src="https://via.placeholder.com/400x250/ff006e/ffffff?text=BATTLE+ARENA" alt="Battle Arena">
+            <div class="game-overlay">
+              <button class="play-btn">
+                <i class="fas fa-play"></i>
+              </button>
+            </div>
+          </div>
+          <div class="game-info">
+            <h3>BATTLE ARENA</h3>
+            <p>Intense multiplayer combat</p>
+            <div class="game-stats">
+              <span><i class="fas fa-users"></i> 1.2M</span>
+              <span><i class="fas fa-star"></i> 4.8</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="game-card">
+          <div class="game-image">
+            <img src="https://via.placeholder.com/400x250/00f5ff/ffffff?text=RACING+PRO" alt="Racing Pro">
+            <div class="game-overlay">
+              <button class="play-btn">
+                <i class="fas fa-play"></i>
+              </button>
+            </div>
+          </div>
+          <div class="game-info">
+            <h3>RACING PRO</h3>
+            <p>Ultimate racing experience</p>
+            <div class="game-stats">
+              <span><i class="fas fa-users"></i> 800K</span>
+              <span><i class="fas fa-star"></i> 4.6</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="game-card">
+          <div class="game-image">
+            <img src="https://via.placeholder.com/400x250/ffbe0b/ffffff?text=SPACE+WAR" alt="Space War">
+            <div class="game-overlay">
+              <button class="play-btn">
+                <i class="fas fa-play"></i>
+              </button>
+            </div>
+          </div>
+          <div class="game-info">
+            <h3>SPACE WAR</h3>
+            <p>Epic space battles</p>
+            <div class="game-stats">
+              <span><i class="fas fa-users"></i> 500K</span>
+              <span><i class="fas fa-star"></i> 4.9</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="leaderboard" class="section">
+      <h2 class="section-title">TOP PLAYERS</h2>
+      <div class="leaderboard">
+        <div class="leaderboard-header">
+          <span>RANK</span>
+          <span>PLAYER</span>
+          <span>SCORE</span>
+          <span>WINS</span>
+        </div>
+        <div class="leaderboard-item">
+          <span class="rank gold">1</span>
+          <span class="player">
+            <i class="fas fa-crown"></i>
+            xXDragonSlayerXx
+          </span>
+          <span class="score">98,450</span>
+          <span class="wins">1,247</span>
+        </div>
+        <div class="leaderboard-item">
+          <span class="rank silver">2</span>
+          <span class="player">NightHawk</span>
+          <span class="score">87,320</span>
+          <span class="wins">1,089</span>
+        </div>
+        <div class="leaderboard-item">
+          <span class="rank bronze">3</span>
+          <span class="player">PhoenixRising</span>
+          <span class="score">76,890</span>
+          <span class="wins">956</span>
+        </div>
+        <div class="leaderboard-item">
+          <span class="rank">4</span>
+          <span class="player">ShadowHunter</span>
+          <span class="score">65,234</span>
+          <span class="wins">823</span>
+        </div>
+        <div class="leaderboard-item">
+          <span class="rank">5</span>
+          <span class="player">CyberNinja</span>
+          <span class="score">54,678</span>
+          <span class="wins">712</span>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer id="main-footer">
+    <div class="footer-content">
+      <div class="footer-section">
+        <h3>CONNECT WITH US</h3>
+        <div class="social-links">
+          <a href="#"><i class="fab fa-discord"></i></a>
+          <a href="#"><i class="fab fa-twitch"></i></a>
+          <a href="#"><i class="fab fa-youtube"></i></a>
+          <a href="#"><i class="fab fa-twitter"></i></a>
+          <a href="#"><i class="fab fa-instagram"></i></a>
+        </div>
+      </div>
+      <div class="footer-section">
+        <h3>GAME INFO</h3>
+        <p>System Requirements</p>
+        <p>Download Game</p>
+        <p>Support Center</p>
+      </div>
+      <div class="footer-section">
+        <h3>COMMUNITY</h3>
+        <p>Forums</p>
+        <p>Discord Server</p>
+        <p>Tournaments</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2023 GAMEZONE. ALL RIGHTS RESERVED.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
